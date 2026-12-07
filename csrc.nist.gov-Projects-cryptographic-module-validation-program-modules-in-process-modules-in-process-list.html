@@ -1,3 +1,2756 @@
-<html><body><h1>503 Service Unavailable</h1>
-No server is available to handle this request.
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65942c8ed76c595',t:'MTc5NjUzODgyNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65942c8ed76c595',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
+<!DOCTYPE html>
+<html lang="en-us" xml:lang="en-us">
+<head>
+    <meta charset="utf-8" />
+    <title>Cryptographic Module Validation Program | CSRC</title>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="content-style-type" content="text/css" />
+    <meta http-equiv="content-script-type" content="text/javascript" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="msapplication-config" content="/CSRC/Media/images/favicons/browserconfig.xml" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="google-site-verification" content="xbrnrVYDgLD-Bd64xHLCt4XsPXzUhQ-4lGMj4TdUUTA" />
+    
+
+	<meta name="description" content="The MIP list contains cryptographic modules on which the CMVP is actively working on. For a module to transition from Pending Review to Review, the lab must first pay the NIST Cost Recovery fee, and then the report will be assigned as resources become..." />
+
+	<!-- dcterms meta information -->
+	<meta name="dcterms.title" content="Modules In Process List - Cryptographic Module Validation Program | CSRC | CSRC" />
+	<meta name="dcterms.description" content="The MIP list contains cryptographic modules on which the CMVP is actively working on. For a module to transition from Pending Review to Review, the lab must first pay the NIST Cost Recovery fee, and then the report will be assigned as resources become..." />
+	<meta name="dcterms.creator" content="Computer Security Division, Information Technology Laboratory, National Institute of Standards and Technology, U.S. Department of Commerce" />
+	<meta name="dcterms.date.created" scheme="ISO8601" content="2016-10-11" />
+	<meta name="dcterms.date.reviewed" scheme="ISO8601" content="2026-12-04" />
+	<meta name="dcterms.language" scheme="DCTERMS.RFC1766" content="EN-US" />
+
+	<!-- Facebook OpenGraph Tags -->
+	<meta name="og:site_name" content="CSRC | NIST" />
+	<meta name="og:type" content="article" />
+	<meta name="og:url" content="https://content.csrc.e1a.nist.gov/Projects/cryptographic-module-validation-program/modules-in-process/modules-in-process-list" />
+	<meta name="og:title" content="Modules In Process List - Cryptographic Module Validation Program | CSRC | CSRC" />
+	<meta name="og:description" content="The MIP list contains cryptographic modules on which the CMVP is actively working on. For a module to transition from Pending Review to Review, the lab must first pay the NIST Cost Recovery fee, and then the report will be assigned as resources become available. The validation process is a joint effort between the CMVP, the laboratory and the vendor and therefore, for any given module, the action to respond could reside with the CMVP, the lab or the vendor. This list provides some granularity into which entity has the action. The various circumstances that can trigger &#39;Hold&#39; are stated in the FIPS 140-3 Management Manual, Section 4.3.4. For each submission, the status and the date it went into that state is listed. If you would like more information for a specific cryptographic module or its schedule, please contact the vendor. See&#160;Modules In Process&#160;page for additional details on the different module states.&#160; &#160;" />
+
+	<meta name="article:tag" content="cryptography; testing &amp; validation; hardware; software &amp; firmware" />
+	<meta name="article:published_time" content="2016-10-11" />
+		<meta name="article:modified_time" content="2026-12-04" />
+
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="/images/icons/favicon-32x32.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="/images/icons/favicon-16x16.png" sizes="16x16" />
+    <link rel="manifest" href="/images/icons/manifest.json" />
+    <link rel="mask-icon" href="/images/icons/safari-pinned-tab.svg" color="#000000" />
+    <link href="/CSRC/Media/images/favicons/favicon.ico" type="image/x-icon" rel="shortcut icon" />
+    <link href="/CSRC/Media/images/favicons/favicon.ico" type="image/x-icon" rel="icon" />
+    <link href="/dist/app.css" rel="stylesheet" />
+    
+    <!-- Highlight.js -->
+    <link href="/dist/highlight-js/github.css" rel="stylesheet" />
+    
+    <!-- USWDS Top -->
+    <link href="/dist/uswds/css/uswds.css" type="text/css" rel="stylesheet" />
+    <script type="text/javascript" src="/dist/uswds/js/uswds-init.min.js"></script>
+
+    <!-- reCAPTCHA v3 -->
+    <style>
+    .grecaptcha-badge {
+        visibility: hidden;
+    }
+    </style>
+
+    
+	<style type="text/css">
+		.nowrap {
+			white-space: nowrap;
+		}
+
+		#MIPFooter tr td {
+			font-weight: bold;
+			text-align: right;
+		}
+	</style>
+
+
+    <script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=nist&subagency=csrc&pua=UA-66610693-15&yt=true&exts=xsd,xml,wav,mpg,mpeg,avi,rtf,webm,ogg,ogv,oga,map,otf,eot,svg,ttf,woff"></script>
+    <style id="antiClickjackCss">
+        body > * {
+            display: none !important;
+        }
+        #antiClickjack {
+            display: block !important;
+        }
+    </style>
+    <noscript>
+        <style id="antiClickjackNoScript">
+            body > * { display: block !important; }
+            #antiClickjack {
+                display: none !important;
+            }
+        </style>
+    </noscript>
+    <script type="text/javascript" id="antiClickjackScript">
+        if (self === top) {
+            // no clickjacking
+            var antiClickjack = document.getElementById("antiClickjackCss"); antiClickjack.parentNode.removeChild(antiClickjack);
+        } else {
+            setTimeout(tryForward(), 5000);
+        }
+        function tryForward() {
+            top.location = self.location;
+        }
+    </script>
+    <!-- Google tag (gtag.js) --> 
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-TSQ0PLGJZP"></script> 
+    <script>   window.dataLayer = window.dataLayer || [];   function gtag(){dataLayer.push(arguments);}   gtag('js', new Date());   gtag('config', 'G-TSQ0PLGJZP'); </script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MZQC4NCJ');</script>
+    <!-- End Google Tag Manager -->
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MZQC4NCJ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div id="antiClickjack" style="display: none;">
+        <strong style="font-size: 1.6rem;">You are viewing this page in an unauthorized frame window.</strong>
+        <p>This is a potential security issue, you are being redirected to <a href="https://csrc.nist.gov">https://csrc.nist.gov</a>.</p>
+    </div>
+
+    <section
+    class="usa-banner"
+    aria-label="Official website of the United States government">
+    <div class="usa-accordion">
+        <header class="usa-banner__header">
+            <noscript>
+                <p style="font-size: 0.85rem; font-weight: bold;">You have JavaScript disabled. This site requires JavaScript to be enabled for complete site functionality.</p>
+            </noscript>
+            <div class="usa-banner__inner">
+                <div class="grid-col-auto">
+                    <img
+                        aria-hidden="true"
+                        class="usa-banner__header-flag"
+                        src="/dist/uswds/img/us_flag_small.png"
+                        alt=""/>
+                </div>
+                <div class="grid-col-fill tablet:grid-col-auto" aria-hidden="true">
+                    <p class="usa-banner__header-text">
+                        An official website of the United States government
+                    </p>
+                    <p class="usa-banner__header-action">Here’s how you know</p>
+                </div>
+                <button
+                    type="button"
+                    class="usa-accordion__button usa-banner__button"
+                    aria-expanded="false"
+                    aria-controls="gov-banner-default">
+                    <span class="usa-banner__button-text">Here’s how you know</span>
+                </button>
+            </div>
+        </header>
+        <div
+            class="usa-banner__content usa-accordion__content"
+            id="gov-banner-default">
+            <div class="grid-row grid-gap-lg">
+                <div class="usa-banner__guidance tablet:grid-col-6">
+                    <img
+                        class="usa-banner__icon usa-media-block__img"
+                        src="/dist/uswds/img/icon-dot-gov.svg"
+                        role="img"
+                        alt=""
+                        aria-hidden="true"/>
+                    <div class="usa-media-block__body">
+                        <p>
+                            <strong>Official websites use .gov</strong><br/>A
+                            <strong>.gov</strong> website belongs to an official government
+                            organization in the United States.
+                        </p>
+                    </div>
+                </div>
+                <div class="usa-banner__guidance tablet:grid-col-6">
+                    <img
+                        class="usa-banner__icon usa-media-block__img"
+                        src="/dist/uswds/img/icon-https.svg"
+                        role="img"
+                        alt=""
+                        aria-hidden="true"/>
+                    <div class="usa-media-block__body">
+                        <p>
+                            <strong>Secure .gov websites use HTTPS</strong><br/>A
+                            <strong>lock</strong> (
+                            <span class="icon-lock">
+                                <svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    width="52"
+                                    height="64"
+                                    viewBox="0 0 52 64"
+                                    class="usa-banner__lock-image"
+                                    role="img"
+                                    aria-labelledby="banner-lock-description-default"
+                                    focusable="false">
+                                    <title id="banner-lock-title-default">Lock</title>
+                                    <desc id="banner-lock-description-default">Locked padlock icon</desc>
+                                    <path
+                                        fill="#000000"
+                                        fill-rule="evenodd"
+                                        d="M26 0c10.493 0 19 8.507 19 19v9h3a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4h3v-9C7 8.507 15.507 0 26 0zm0 8c-5.979 0-10.843 4.77-10.996 10.712L15 19v9h22v-9c0-6.075-4.925-11-11-11z"/>
+                                </svg>
+                            </span
+                            >) or <strong>https://</strong> means you’ve safely connected to
+                            the .gov website. Share sensitive information only on official,
+                            secure websites.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <nav id="navbar" class="navbar">
+    <div id="nist-menu-container" class="container">
+        <div class="row">
+            <!-- Brand -->
+            <div class="col-xs-6 col-md-4 navbar-header">
+                <a class="navbar-brand" href="https://www.nist.gov" target='_blank' rel="noopener noreferrer" id="navbar-brand-image">
+                    <img src="/CSRC/media/images/svg/nist-logo.svg" alt="National Institute of Standards and Technology" width="110" height="30">
+                </a>
+            </div>
+            <div class="col-xs-6 col-md-8 navbar-nist-logo">
+                <div class="form-inline hidden-sm hidden-xs">
+                    <form name="site-search" id="site-search-form" action="/search" method="GET">
+                        <label for="search-csrc-query" class="element-invisible">Search</label>
+                        <input autocomplete="off" class="form-control" id="search-csrc-query" name="keywords" type="text" size="15" maxlength="128" placeholder="Search CSRC" />
+                        <input type="hidden" name="ipp" value="25" />
+                        <input type="hidden" name="sortBy" value="relevance" />
+                        <input type="hidden" name="showOnly" value="publications,projects,news,events,presentations,glossary,topics" />
+                        <input type="hidden" name="topicsMatch" value="ANY" />
+                        <input type="hidden" name="status" value="Final,Draft" />
+                        <button type="submit" id="search-csrc-submit-btn" class="form-submit">
+                            <span class="element-invisible">Search</span>
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </form>
+                </div>
+                <span id="nvd-menu-button" class="pull-right">
+                    <a href="#" id="nvd-menu-button-link">
+                        <span class="fa fa-bars"></span>
+                        <span id="nvd-menu-full-text">CSRC MENU</span>
+                    </a>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <div class="form-inline hidden-md hidden-lg">
+        <form name="site-search-mobile" id="site-search-form-mobile" action="/search" method="GET">
+            <label for="search-csrc-query-mobile" class="element-invisible">Search</label>
+            <input autocomplete="off" class="form-control" id="search-csrc-query-mobile" name="keywords" type="text" size="15" maxlength="128" placeholder="Search CSRC" />
+            <button type="submit" id="search-csrc-submit-btn-mobile" class="form-submit">
+                <span class="element-invisible">Search</span>
+                <i class="fa fa-search"></i>
+            </button>
+        </form>
+    </div>
+    <div class="main-menu-row container">
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div id="main-menu-drop" class="col-lg-12" style="display: none;">
+            <ul>
+                <li><a href="/projects">Projects</a></li>
+                <li>
+                    <a href="/publications">
+                        Publications
+                        <span class="expander fa fa-plus" id="main-menu-pubs-expander" data-expander-name="publications" data-expanded="false">
+                            <span class="element-invisible">Expand or Collapse</span>
+                        </span>
+                    </a>
+                    <div style="display: none;" class="sub-menu" data-expander-trigger="publications" id="main-menu-pubs-expanded">
+                        <div class="row">
+                            <div class="col-lg-4">
+                                <p><a href="/publications/drafts-open-for-comment">Drafts for Public Comment</a></p>
+                                <p><a href="/publications/draft-pubs">All Public Drafts</a></p>
+                                <p><a href="/publications/final-pubs">Final Pubs</a></p>
+                                <p><a href="/publications/fips">FIPS <small>(standards)</small></a></p>
+                            </div>
+                            <div class="col-lg-4">
+                                <p><a href="/publications/sp">Special Publications (SP<small>s</small>)</a></p>
+                                <p><a href="/publications/ir">IR <small>(interagency/internal reports)</small></a></p>
+                                <p><a href="/publications/cswp">CSWP <small>(cybersecurity white papers)</small></a></p>
+                                <p><a href="/publications/itl-bulletin">ITL Bulletins</a></p>
+                            </div>
+                            <div class="col-lg-4">
+                                <p><a href="/publications/project-description">Project Descriptions</a></p>
+                                <p><a href="/publications/journal-article">Journal Articles</a></p>
+                                <p><a href="/publications/conference-paper">Conference Papers</a></p>
+                                <p><a href="/publications/book">Books</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li>
+                    <a href="/topics">
+                        Topics
+                        <span class="expander fa fa-plus" id="main-menu-topics-expander" data-expander-name="topics" data-expanded="false">
+                            <span class="element-invisible">Expand or Collapse</span>
+                        </span>
+                    </a>
+                    <div style="display: none;" class="sub-menu" data-expander-trigger="topics" id="main-menu-topics-expanded">
+                        <div class="row">
+                            <div class="col-lg-4">
+                                <p><a href="/Topics/Security-and-Privacy">Security & Privacy</a></p>
+                                <p><a href="/Topics/Applications">Applications</a></p>
+                            </div>
+                            <div class="col-lg-4">
+                                <p><a href="/Topics/Technologies">Technologies</a></p>
+                                <p><a href="/Topics/Sectors">Sectors</a></p>
+                            </div>
+                            <div class="col-lg-4">
+                                <p><a href="/Topics/Laws-and-Regulations">Laws & Regulations</a></p>
+                                <p><a href="/Topics/Activities-and-Products">Activities & Products</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li><a href="/news">News & Updates</a></li>
+                <li><a href="/events">Events</a></li>
+                <li><a href="/glossary">Glossary</a></li>
+                <li><a href="/faq">FAQ</a></li>
+                <li>
+                    <a href="/about">
+                        About CSRC
+                        <span class="expander fa fa-plus" id="main-menu-about-expander" data-expander-name="about" data-expanded="false">
+                            <span class="element-invisible">Expand or Collapse</span>
+                        </span>
+                    </a>
+                    <div style="display: none;" class="sub-menu" data-expander-trigger="about" id="main-menu-about-expanded">
+                        <div class="row">
+                            <div class="col-lg-6">
+                                <p>
+                                    <strong><a href="/Groups/Computer-Security-Division">Computer Security Division</a></strong><br />
+                                    <ul>
+                                        <li><a href="/Groups/Computer-Security-Division/Cryptographic-Technology">Cryptographic Technology</a></li>
+                                        <li><a href="/Groups/Computer-Security-Division/software-security-group">Software Security Group</a></li>
+                                        <li><a href="/Groups/Computer-Security-Division/hardware-security-group">Hardware Security Group</a></li>
+                                        <li><a href="/Groups/Computer-Security-Division/Security-Engineering-and-Risk-Management">Security Engineering and Risk Management</a></li>
+                                    </ul>
+                                </p>
+                            </div>
+                            <div class="col-lg-6">
+                                <p>
+                                    <strong><a href="/Groups/Applied-Cybersecurity-Division">Applied Cybersecurity Division</a></strong><br />
+                                    <ul>
+                                        <li><a href="/Groups/Applied-Cybersecurity-Division/Cybersecurity-and-Privacy-Applications">Cybersecurity and Privacy Applications</a></li>
+                                        <li><a href="/Groups/Applied-Cybersecurity-Division/National-Cybersecurity-Center-of-Excellence">National Cybersecurity Center of Excellence (NCCoE)</a></li>
+                                        <li><a href="https://www.nist.gov/nice/">National Initiative for Cybersecurity Education (NICE)</a></li>
+                                    </ul>
+                                </p>
+                                <p>
+                                    <a href="/contact">
+                                        Contact Us
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div><!-- /#mobile-nav-container -->
+    </div>
+
+</nav>
+
+    <section id="itl-header" class="has-menu">
+        <div class="itl-background"></div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12 col-md-8">
+                        <div class="hidden-xs hidden-sm" id="itl-header-lg">
+                            <a href="https://www.nist.gov/itl" target='_blank' rel="noopener noreferrer" id="itl-header-link">Information Technology Laboratory</a>
+                        </div>
+                        <div class="hidden-xs hidden-sm" id="csrc-header-lg">
+                            <a href="/" id="csrc-header-link-lg">Computer Security Resource Center</a>
+                        </div>
+                    </div>
+                    <div class="col-sm-12 col-md-4">
+                        <div class="hidden-xs hidden-sm hidden-md">
+                            <a id="logo-csrc-lg" href="/"><img id="img-logo-csrc-lg" src="/CSRC/Media/images/nist-logo-csrc-white.svg" alt="CSRC Logo" class="csrc-header-logo"></a>
+                        </div>
+                        <div class="hidden-lg">
+                            <a id="logo-csrc-sm" href="/"><img id="img-logo-csrc-sm" src="/CSRC/Media/images/nist-logo-csrc-white.svg" alt="CSRC Logo" class="csrc-header-logo"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <div id="body-section" class="container">
+        
+        
+
+
+
+<div class="breadcrumb">
+        <a href="/projects" class="breadcrumb-link">Projects</a>
+        <a href="/projects/cryptographic-module-validation-program" class="breadcrumb-link">Cryptographic Module Validation Program</a>
+        <a href="/projects/cryptographic-module-validation-program/modules-in-process" class="breadcrumb-link">Modules In Process</a>
+</div>
+
+
+	<h1 id="projectName">Cryptographic Module Validation Program <small id="project-acronym">CMVP</small></h1>
+
+
+<div class="page-social-buttons" id=&quot;news-social-buttons&quot;>
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcsrc.nist.gov%2Fprojects%2Fcryptographic-module-validation-program%2Fmodules-in-process%2Fmodules-in-process-list" class="social-facebook"><i class="fa fa-facebook fa-fw" aria-hidden="true"></i><span class="sr-only">Share to Facebook</span></a>
+    <a href="https://x.com/share?url=https%3A%2F%2Fcsrc.nist.gov%2Fprojects%2Fcryptographic-module-validation-program%2Fmodules-in-process%2Fmodules-in-process-list" class="social-twitter"><i class="fa-brands fa-x-twitter"></i><span class="sr-only">Share to X</span></a>
+    <a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fcsrc.nist.gov%2Fprojects%2Fcryptographic-module-validation-program%2Fmodules-in-process%2Fmodules-in-process-list&amp;source=csrc.nist.gov" class="social-linked-in"><i class="fa fa-linkedin fa-fw" aria-hidden="true"></i><span class="sr-only">Share to LinkedIn</span></a>
+    <a href="/cdn-cgi/l/email-protection#023d717760686761763f617170612c6c6b71762c656d7424636f7239606d667b3f416a676169226d777622766a6b7122716b7667226a76767271382d2d617170612c6c6b71762c656d742d52706d68676176712d61707b72766d657063726a6b612f6f6d66776e672f74636e6b6663766b6d6c2f72706d6570636f2d6f6d66776e67712f6b6c2f72706d616771712d6f6d66776e67712f6b6c2f72706d616771712f6e6b7176" class="social-email"><i class="fa fa-envelope fa-fw" aria-hidden="true"></i><span class="sr-only">Share ia Email</span></a>
+</div>
+
+
+<div class="row visible-sm visible-xs visible-md">
+	<div class="col-sm-12">
+        <div class="bs-callout bs-callout-subnav" id="projectLinksContainer-sm">
+            <h4><i class="fa fa-link"></i> Project Links</h4>
+            <div class="project-icons-container">
+                <span>
+                    <a href="/projects/cryptographic-module-validation-program" id="NavOverviewLink-sm">
+                        <i class="fa fa-info-circle"></i> Overview
+                    </a>
+                </span>
+                <span>
+                    <a href="/Projects/cryptographic-module-validation-program/faqs" id="NavFaqsLink-sm">
+                        <i class="fa fa-question-circle"></i> FAQs
+                    </a>
+                </span>
+                                <span>
+                    <a href="/Projects/cryptographic-module-validation-program/news" id="NavNewsLink-sm" data-count="2">
+                        <i class="fa fa-newspaper-o"></i> News &amp; Updates
+                    </a>
+                </span>
+                                                <span>
+                    <a href="/Projects/cryptographic-module-validation-program/publications" id="NavPubsLink-sm" data-count="10">
+                        <i class="fa fa-file-text"></i> Publications
+                    </a>
+                </span>
+                            </div>
+        </div>
+	</div>
+</div>
+
+
+<div class="row">
+
+	<div class="col-sm-12">
+
+		<h3 id="pageName">Modules In Process List</h3>
+
+
+		<p id="content">
+			The MIP list contains cryptographic modules on which the CMVP is actively working on. For a module to transition from Pending Review to Review, the lab must first pay the NIST Cost Recovery fee, and then the report will be assigned as resources become available. The validation process is a joint effort between the CMVP, the laboratory and the vendor and therefore, for any given module, the action to respond could reside with the CMVP, the lab or the vendor. This list provides some granularity into which entity has the action. The various circumstances that can trigger "Hold" are stated in the <a href="https://csrc.nist.gov/Projects/cryptographic-module-validation-program/cmvp-fips-140-3-management-manual">FIPS 140-3 Management Manual</a>, Section 4.3.4. For each submission, the status and the date it went into that state is listed. If you would like more information for a specific cryptographic module or its schedule, please contact the vendor. See&nbsp;<a data-csrc-link="true" data-node-guid="0431d6de-c342-4c34-b3b4-a0c928bb0547" href="/projects/cryptographic-module-validation-program/modules-in-process">Modules In Process</a>&nbsp;page for additional details on the different module states.&nbsp;<br>
+&nbsp;
+		</p>
+
+			<p>
+				Last Updated: 12/6/2026
+			</p>
+			<table class="table table-striped table-condensed publications-table table-bordered">
+				<thead>
+					<tr>
+						<th class="text-center">Module Name</th>
+						<th class="text-center">Vendor Name</th>
+						<th class="text-center">Standard</th>
+						<th class="text-center">Status</th>
+					</tr>
+				</thead>
+				<tbody>
+						<tr>
+							<td>Samsung NVMe TCG Opal SSC SEDs PM9D3a Series</td>
+							<td>
+								 Samsung Electronics Co., Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13624" href="#d13624" onclick="ShowContacts(13624)">
+										<i id="i13624" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13624" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (9/10/2026)</td>
+						</tr>
+						<tr>
+							<td>Samsung NVMe TCG Opal SSC SEDs PM9D3a Series</td>
+							<td>
+								 Samsung Electronics Co., Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13614" href="#d13614" onclick="ShowContacts(13614)">
+										<i id="i13614" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13614" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (7/7/2026)</td>
+						</tr>
+						<tr>
+							<td>Alibaba Cloud Crypto</td>
+							<td>
+								Alibaba Cloud Computing Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13532" href="#d13532" onclick="ShowContacts(13532)">
+										<i id="i13532" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13532" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (12/3/2026)</td>
+						</tr>
+						<tr>
+							<td>Schlage Wireless Cryptographic Module</td>
+							<td>
+								Allegion PLC
+									<a class="btn" role="button" data-toggle="collapse" id="a13011" href="#d13011" onclick="ShowContacts(13011)">
+										<i id="i13011" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13011" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (10/16/2026)</td>
+						</tr>
+						<tr>
+							<td>AWS Key Management Service HSM</td>
+							<td>
+								Amazon Web Services, Inc
+									<a class="btn" role="button" data-toggle="collapse" id="a13354" href="#d13354" onclick="ShowContacts(13354)">
+										<i id="i13354" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13354" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/30/2026)</td>
+						</tr>
+						<tr>
+							<td>AWS Key Management Service HSM</td>
+							<td>
+								Amazon Web Services, Inc
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/6/2026)</td>
+						</tr>
+						<tr>
+							<td>AWS Key Management Service HSM</td>
+							<td>
+								Amazon Web Services, Inc
+									<a class="btn" role="button" data-toggle="collapse" id="a13353" href="#d13353" onclick="ShowContacts(13353)">
+										<i id="i13353" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13353" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/10/2026)</td>
+						</tr>
+						<tr>
+							<td>Amazon Linux 2023 Kernel Cryptographic API</td>
+							<td>
+								Amazon Web Services, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13485" href="#d13485" onclick="ShowContacts(13485)">
+										<i id="i13485" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13485" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/13/2026)</td>
+						</tr>
+						<tr>
+							<td>AWS-LC 5 Cryptographic Module (dynamic)</td>
+							<td>
+								Amazon Web Services, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13871" href="#d13871" onclick="ShowContacts(13871)">
+										<i id="i13871" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13871" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/28/2026)</td>
+						</tr>
+						<tr>
+							<td>AWS-LC 5 Cryptographic Module (static)</td>
+							<td>
+								Amazon Web Services, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13872" href="#d13872" onclick="ShowContacts(13872)">
+										<i id="i13872" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13872" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/29/2026)</td>
+						</tr>
+						<tr>
+							<td>Apple corecrypto Module OS 26 [Apple silicon, Kernel, Software, SL1]</td>
+							<td>
+								Apple Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13591" href="#d13591" onclick="ShowContacts(13591)">
+										<i id="i13591" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13591" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (11/25/2026)</td>
+						</tr>
+						<tr>
+							<td>Apple corecrypto Module OS 26 [Apple Silicon, Secure Key Store, Hardware, SL2/PHY3]</td>
+							<td>
+								Apple Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13862" href="#d13862" onclick="ShowContacts(13862)">
+										<i id="i13862" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13862" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (12/4/2026)</td>
+						</tr>
+						<tr>
+							<td>Apple corecrypto Module OS 26 [Apple Silicon, Secure Key Store, Hardware, SL2/PHY3]</td>
+							<td>
+								Apple Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13592" href="#d13592" onclick="ShowContacts(13592)">
+										<i id="i13592" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13592" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (12/4/2026)</td>
+						</tr>
+						<tr>
+							<td>Apple corecrypto Module OS 26 [Apple silicon, User, Software, SL1]</td>
+							<td>
+								Apple Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13590" href="#d13590" onclick="ShowContacts(13590)">
+										<i id="i13590" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13590" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (11/25/2026)</td>
+						</tr>
+						<tr>
+							<td>Mediant 800 Session Border Controller/Media Gateway, Mediant 2600/4000B/9080B Session Border Controllers, and MediaPack 1288 Media Gateway</td>
+							<td>
+								AudioCodes Ltd
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/13/2026)</td>
+						</tr>
+						<tr>
+							<td>Mediant Virtual Edition SBC and Cloud Edition SBC</td>
+							<td>
+								AudioCodes Ltd
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/13/2026)</td>
+						</tr>
+						<tr>
+							<td>AC8025 HSM </td>
+							<td>
+								AutoChips Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13176" href="#d13176" onclick="ShowContacts(13176)">
+										<i id="i13176" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13176" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (10/9/2026)</td>
+						</tr>
+						<tr>
+							<td>Barco ICMP-XS Cryptographic Module</td>
+							<td>
+								Barco n.v.
+									<a class="btn" role="button" data-toggle="collapse" id="a13046" href="#d13046" onclick="ShowContacts(13046)">
+										<i id="i13046" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13046" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Finalization  (11/19/2026)</td>
+						</tr>
+						<tr>
+							<td>Security Builder FIPS Java Module</td>
+							<td>
+								Blackberry Limited
+									<a class="btn" role="button" data-toggle="collapse" id="a13374" href="#d13374" onclick="ShowContacts(13374)">
+										<i id="i13374" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13374" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (12/4/2026)</td>
+						</tr>
+						<tr>
+							<td>Security Builder FIPS Module</td>
+							<td>
+								Blackberry Limited
+									<a class="btn" role="button" data-toggle="collapse" id="a13373" href="#d13373" onclick="ShowContacts(13373)">
+										<i id="i13373" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13373" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Finalization  (11/23/2026)</td>
+						</tr>
+						<tr>
+							<td>Broadcom PGP Cryptographic Engine (Kernel Mode)</td>
+							<td>
+								Broadcom Inc
+									<a class="btn" role="button" data-toggle="collapse" id="a13846" href="#d13846" onclick="ShowContacts(13846)">
+										<i id="i13846" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13846" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (11/12/2026)</td>
+						</tr>
+						<tr>
+							<td>PGP Cryptographic Engine</td>
+							<td>
+								Broadcom Inc
+									<a class="btn" role="button" data-toggle="collapse" id="a13307" href="#d13307" onclick="ShowContacts(13307)">
+										<i id="i13307" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13307" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (11/10/2026)</td>
+						</tr>
+						<tr>
+							<td>BCM58202B1 CV4</td>
+							<td>
+								Broadcom Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13803" href="#d13803" onclick="ShowContacts(13803)">
+										<i id="i13803" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13803" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (10/20/2026)</td>
+						</tr>
+						<tr>
+							<td>VMware's Linux Kernel Cryptographic Module</td>
+							<td>
+								Broadcom Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13390" href="#d13390" onclick="ShowContacts(13390)">
+										<i id="i13390" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13390" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/6/2026)</td>
+						</tr>
+						<tr>
+							<td>VMware's VPN Crypto Module</td>
+							<td>
+								Broadcom Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/17/2026)</td>
+						</tr>
+						<tr>
+							<td>Canonical Ltd. Ubuntu 22.04 GnuTLS Cryptographic Module</td>
+							<td>
+								Canonical Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (9/23/2026)</td>
+						</tr>
+						<tr>
+							<td>Canonical Ltd. Ubuntu 22.04 Libgcrypt Cryptographic Module</td>
+							<td>
+								Canonical Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (9/24/2026)</td>
+						</tr>
+						<tr>
+							<td>Canonical Ltd. Ubuntu 22.04 OpenSSL Cryptographic Module</td>
+							<td>
+								Canonical Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (9/23/2026)</td>
+						</tr>
+						<tr>
+							<td>Canonical Ltd. Ubuntu 22.04 OpenSSL Cryptographic Module</td>
+							<td>
+								Canonical Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13797" href="#d13797" onclick="ShowContacts(13797)">
+										<i id="i13797" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13797" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/24/2026)</td>
+						</tr>
+						<tr>
+							<td>Canonical Ltd. Ubuntu 22.04 Strongswan Cryptographic Module</td>
+							<td>
+								Canonical Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (9/24/2026)</td>
+						</tr>
+						<tr>
+							<td>Canonical Ltd. Ubuntu 24.04 Libgcrypt Cryptographic Module</td>
+							<td>
+								Canonical Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13001" href="#d13001" onclick="ShowContacts(13001)">
+										<i id="i13001" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13001" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/21/2026)</td>
+						</tr>
+						<tr>
+							<td>Canonical Ltd. Ubuntu 24.04 OpenSSL Cryptographic Module</td>
+							<td>
+								Canonical Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13861" href="#d13861" onclick="ShowContacts(13861)">
+										<i id="i13861" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13861" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/23/2026)</td>
+						</tr>
+						<tr>
+							<td>Check Point Gaia OS R82.10 Cryptography Module running on Check Point Firewall models MHO140, MHO175, 3920, 3950, 3970, 3980, 9100, 9200, 9300, 9400, 9700, 9800, 19100, 19200, 29100, 29200, 700S, 700M, 7000L, 7000XL, 7000Ultra, and Cloud Firewall and Cloud Management series VM with VMware ESXi 8.0.0</td>
+							<td>
+								Check Point Software Technologies
+									<a class="btn" role="button" data-toggle="collapse" id="a13801" href="#d13801" onclick="ShowContacts(13801)">
+										<i id="i13801" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13801" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/24/2026)</td>
+						</tr>
+						<tr>
+							<td>Check Point Gaia OS R82.20 Cryptography Module running on Check Point Firewall models MHO140, MHO175, 3920, 3950, 3970, 3980, 9100, 9200, 9300, 9400, 9700, 9800, 19100, 19200, 29100, 29200, 700S, 700M, 7000L, 7000XL, 7000Ultra, and Cloud Firewall and Cloud Management series VM with VMware ESXi 8.0.0</td>
+							<td>
+								Check Point Software Technologies
+									<a class="btn" role="button" data-toggle="collapse" id="a13834" href="#d13834" onclick="ShowContacts(13834)">
+										<i id="i13834" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13834" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/24/2026)</td>
+						</tr>
+						<tr>
+							<td>WaveLogic 5 Extreme Encryption Modem</td>
+							<td>
+								Ciena Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13585" href="#d13585" onclick="ShowContacts(13585)">
+										<i id="i13585" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13585" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (12/2/2026)</td>
+						</tr>
+						<tr>
+							<td>Cisco 8200 Series Routers</td>
+							<td>
+								Cisco Systems, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13315" href="#d13315" onclick="ShowContacts(13315)">
+										<i id="i13315" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13315" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (6/1/2026)</td>
+						</tr>
+						<tr>
+							<td>Cisco 8800 Series Routers without MACsec</td>
+							<td>
+								Cisco Systems, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13276" href="#d13276" onclick="ShowContacts(13276)">
+										<i id="i13276" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13276" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (1/29/2026)</td>
+						</tr>
+						<tr>
+							<td>Cisco 8808 Router with MACsec</td>
+							<td>
+								Cisco Systems, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13231" href="#d13231" onclick="ShowContacts(13231)">
+										<i id="i13231" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13231" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (12/3/2026)</td>
+						</tr>
+						<tr>
+							<td>Citrix FIPS Cryptographic Module</td>
+							<td>
+								Citrix Systems, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13286" href="#d13286" onclick="ShowContacts(13286)">
+										<i id="i13286" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13286" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (6/15/2026)</td>
+						</tr>
+						<tr>
+							<td>HF SDR Cryptography Module</td>
+							<td>
+								Codan DTC
+									<a class="btn" role="button" data-toggle="collapse" id="a13683" href="#d13683" onclick="ShowContacts(13683)">
+										<i id="i13683" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13683" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/16/2026)</td>
+						</tr>
+						<tr>
+							<td>Code Siren Post-Quantum Cryptographic (PQC) Library for Desktop</td>
+							<td>
+								Code Siren, LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a13675" href="#d13675" onclick="ShowContacts(13675)">
+										<i id="i13675" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13675" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (7/7/2026)</td>
+						</tr>
+						<tr>
+							<td>Code Siren Post-Quantum Cryptographic (PQC) Library for Mobile</td>
+							<td>
+								Code Siren, LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a13676" href="#d13676" onclick="ShowContacts(13676)">
+										<i id="i13676" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13676" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (7/9/2026)</td>
+						</tr>
+						<tr>
+							<td>Commvault Crypto Library</td>
+							<td>
+								Commvault Systems, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/11/2026)</td>
+						</tr>
+						<tr>
+							<td>ComPLUS Streamcaster Series Mesh 9k Radio</td>
+							<td>
+								ComPLUS Electronics & Information Company Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13815" href="#d13815" onclick="ShowContacts(13815)">
+										<i id="i13815" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13815" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (10/20/2026)</td>
+						</tr>
+						<tr>
+							<td>CIQ Linux Kernel - Kernel Cryptographic API</td>
+							<td>
+								Ctrl IQ, Inc
+									<a class="btn" role="button" data-toggle="collapse" id="a13751" href="#d13751" onclick="ShowContacts(13751)">
+										<i id="i13751" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13751" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/24/2026)</td>
+						</tr>
+						<tr>
+							<td>Dell BSAFE Crypto Module for C 3.1</td>
+							<td>
+								Dell Australia Pty Limited, BSAFE Product Team
+									<a class="btn" role="button" data-toggle="collapse" id="a13405" href="#d13405" onclick="ShowContacts(13405)">
+										<i id="i13405" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13405" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/23/2026)</td>
+						</tr>
+						<tr>
+							<td>DigiCert TrustCore NanoCrypto Module</td>
+							<td>
+								DigiCert, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13652" href="#d13652" onclick="ShowContacts(13652)">
+										<i id="i13652" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13652" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/9/2026)</td>
+						</tr>
+						<tr>
+							<td>Digital.ai Key & Data Protection Module</td>
+							<td>
+								Digital.ai Software, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/24/2026)</td>
+						</tr>
+						<tr>
+							<td>DINAMO NG Hardware Security Module</td>
+							<td>
+								DINAMO Cyber Security Company
+									<a class="btn" role="button" data-toggle="collapse" id="a13625" href="#d13625" onclick="ShowContacts(13625)">
+										<i id="i13625" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13625" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/16/2026)</td>
+						</tr>
+						<tr>
+							<td>Entrust AuthorityTM Security Kernel</td>
+							<td>
+								Entrust Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13724" href="#d13724" onclick="ShowContacts(13724)">
+										<i id="i13724" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13724" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (11/24/2026)</td>
+						</tr>
+						<tr>
+							<td>nShield 5s Hardware Security Module</td>
+							<td>
+								Entrust Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13433" href="#d13433" onclick="ShowContacts(13433)">
+										<i id="i13433" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13433" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (7/30/2026)</td>
+						</tr>
+						<tr>
+							<td>OTP Token</td>
+							<td>
+								FEITIAN Technologies Co., Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13789" href="#d13789" onclick="ShowContacts(13789)">
+										<i id="i13789" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13789" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/6/2026)</td>
+						</tr>
+						<tr>
+							<td>FortiProxy 7.4 Firmware</td>
+							<td>
+								Fortinet Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13619" href="#d13619" onclick="ShowContacts(13619)">
+										<i id="i13619" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13619" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/4/2026)</td>
+						</tr>
+						<tr>
+							<td>FortiProxy-VM 7.4 Software</td>
+							<td>
+								Fortinet Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13659" href="#d13659" onclick="ShowContacts(13659)">
+										<i id="i13659" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13659" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/4/2026)</td>
+						</tr>
+						<tr>
+							<td>FortiWeb 7.6.7 firmware</td>
+							<td>
+								Fortinet Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13651" href="#d13651" onclick="ShowContacts(13651)">
+										<i id="i13651" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13651" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/26/2026)</td>
+						</tr>
+						<tr>
+							<td>FortiWeb-VM 7.6.7 Software</td>
+							<td>
+								Fortinet Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13653" href="#d13653" onclick="ShowContacts(13653)">
+										<i id="i13653" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13653" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/20/2026)</td>
+						</tr>
+						<tr>
+							<td>FortiGate 7.6</td>
+							<td>
+								Fortinet, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13616" href="#d13616" onclick="ShowContacts(13616)">
+										<i id="i13616" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13616" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (11/25/2026)</td>
+						</tr>
+						<tr>
+							<td>FortiGate-VM 7.6</td>
+							<td>
+								Fortinet, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13615" href="#d13615" onclick="ShowContacts(13615)">
+										<i id="i13615" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13615" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Cost Recovery  (12/4/2026)</td>
+						</tr>
+						<tr>
+							<td>FortiOS 7.6</td>
+							<td>
+								Fortinet, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13617" href="#d13617" onclick="ShowContacts(13617)">
+										<i id="i13617" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13617" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (12/3/2026)</td>
+						</tr>
+						<tr>
+							<td>FUJIFILM BI Cryptographic Kernel Module for WRL</td>
+							<td>
+								FUJIFILM Business Innovation Corp.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (9/28/2026)</td>
+						</tr>
+						<tr>
+							<td>GSP4000 Hardware Security Module</td>
+							<td>
+								Futurex LP
+									<a class="btn" role="button" data-toggle="collapse" id="a13084" href="#d13084" onclick="ShowContacts(13084)">
+										<i id="i13084" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13084" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/30/2026)</td>
+						</tr>
+						<tr>
+							<td>Google CPA2601 Cryptolib</td>
+							<td>
+								Google LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a13850" href="#d13850" onclick="ShowContacts(13850)">
+										<i id="i13850" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13850" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/11/2026)</td>
+						</tr>
+						<tr>
+							<td>Android Kernel Cryptographic Module</td>
+							<td>
+								Google, LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a13860" href="#d13860" onclick="ShowContacts(13860)">
+										<i id="i13860" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13860" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/9/2026)</td>
+						</tr>
+						<tr>
+							<td>BoringCrypto</td>
+							<td>
+								Google, LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a13880" href="#d13880" onclick="ShowContacts(13880)">
+										<i id="i13880" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13880" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (12/3/2026)</td>
+						</tr>
+						<tr>
+							<td>BoringCrypto</td>
+							<td>
+								Google, LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a13434" href="#d13434" onclick="ShowContacts(13434)">
+										<i id="i13434" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13434" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (11/10/2026)</td>
+						</tr>
+						<tr>
+							<td>BoringCrypto</td>
+							<td>
+								Google, LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a13566" href="#d13566" onclick="ShowContacts(13566)">
+										<i id="i13566" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13566" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (6/5/2026)</td>
+						</tr>
+						<tr>
+							<td>BoringCrypto</td>
+							<td>
+								Google, LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a13650" href="#d13650" onclick="ShowContacts(13650)">
+										<i id="i13650" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13650" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (7/6/2026)</td>
+						</tr>
+						<tr>
+							<td>Google Kernel Cryptographic Module</td>
+							<td>
+								Google, LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a13840" href="#d13840" onclick="ShowContacts(13840)">
+										<i id="i13840" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13840" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/14/2026)</td>
+						</tr>
+						<tr>
+							<td>River Cryptographic Module</td>
+							<td>
+								Google, LLC.
+									<a class="btn" role="button" data-toggle="collapse" id="a13424" href="#d13424" onclick="ShowContacts(13424)">
+										<i id="i13424" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13424" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/23/2026)</td>
+						</tr>
+						<tr>
+							<td>Hikvision FIPS Provider</td>
+							<td>
+								Hangzhou Hikvision Digital Technology Co., Ltd
+									<a class="btn" role="button" data-toggle="collapse" id="a13380" href="#d13380" onclick="ShowContacts(13380)">
+										<i id="i13380" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13380" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (11/4/2026)</td>
+						</tr>
+						<tr>
+							<td>Hewlett Packard Enterprise OpenSSL 3 Provider</td>
+							<td>
+								Hewlett Packard Enterprise
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/17/2026)</td>
+						</tr>
+						<tr>
+							<td>HPE Cryptographic Module</td>
+							<td>
+								Hewlett Packard Enterprise 
+									<a class="btn" role="button" data-toggle="collapse" id="a13467" href="#d13467" onclick="ShowContacts(13467)">
+										<i id="i13467" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13467" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (7/6/2026)</td>
+						</tr>
+						<tr>
+							<td>Hitachi Embedded Storage Manager Kernel Crypto API Cryptographic Module</td>
+							<td>
+								Hitachi Vantara, Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13805" href="#d13805" onclick="ShowContacts(13805)">
+										<i id="i13805" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13805" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (12/1/2026)</td>
+						</tr>
+						<tr>
+							<td>HP Inc. Linux KCAPI FIPS Module</td>
+							<td>
+								HP Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13381" href="#d13381" onclick="ShowContacts(13381)">
+										<i id="i13381" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13381" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/7/2026)</td>
+						</tr>
+						<tr>
+							<td>EX4000 platforms with Junos 25.2R2</td>
+							<td>
+								HPE Juniper Networking
+									<a class="btn" role="button" data-toggle="collapse" id="a13691" href="#d13691" onclick="ShowContacts(13691)">
+										<i id="i13691" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13691" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/20/2026)</td>
+						</tr>
+						<tr>
+							<td>EX4100 and EX4100-H MACsec platforms with Junos 25.2R2</td>
+							<td>
+								HPE Juniper Networking
+									<a class="btn" role="button" data-toggle="collapse" id="a13633" href="#d13633" onclick="ShowContacts(13633)">
+										<i id="i13633" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13633" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/20/2026)</td>
+						</tr>
+						<tr>
+							<td>EX4100-F platform with Junos 25.2R2</td>
+							<td>
+								HPE Juniper Networking
+									<a class="btn" role="button" data-toggle="collapse" id="a13634" href="#d13634" onclick="ShowContacts(13634)">
+										<i id="i13634" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13634" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/20/2026)</td>
+						</tr>
+						<tr>
+							<td>HPE Juniper Networking MX10004 and MX10008 Universal Routing Platform with MACsec and IPsec for Junos 26.2R1</td>
+							<td>
+								HPE Juniper Networking
+									<a class="btn" role="button" data-toggle="collapse" id="a13761" href="#d13761" onclick="ShowContacts(13761)">
+										<i id="i13761" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13761" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (11/18/2026)</td>
+						</tr>
+						<tr>
+							<td>HPE Juniper Networking MX301 Universal Routing Platform with MACsec and IPsec for Junos 26.2R1</td>
+							<td>
+								HPE Juniper Networking
+									<a class="btn" role="button" data-toggle="collapse" id="a13760" href="#d13760" onclick="ShowContacts(13760)">
+										<i id="i13760" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13760" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (11/18/2026)</td>
+						</tr>
+						<tr>
+							<td>HPE Juniper Networking MX304 Universal Routing Platform with MACsec and IPsec for Junos 26.2R1</td>
+							<td>
+								HPE Juniper Networking
+									<a class="btn" role="button" data-toggle="collapse" id="a13728" href="#d13728" onclick="ShowContacts(13728)">
+										<i id="i13728" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13728" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (11/18/2026)</td>
+						</tr>
+						<tr>
+							<td>HPE Juniper Networking SRX1K/4K/5K/2300/4300 Services Gateways</td>
+							<td>
+								HPE Juniper Networking
+									<a class="btn" role="button" data-toggle="collapse" id="a13251" href="#d13251" onclick="ShowContacts(13251)">
+										<i id="i13251" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13251" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/13/2026)</td>
+						</tr>
+						<tr>
+							<td>HPE Juniper Networking SRX2300/4120/4700 Services Gateways</td>
+							<td>
+								HPE Juniper Networking
+									<a class="btn" role="button" data-toggle="collapse" id="a13560" href="#d13560" onclick="ShowContacts(13560)">
+										<i id="i13560" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13560" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/9/2026)</td>
+						</tr>
+						<tr>
+							<td>HPE Juniper Networking SRX380 SD-WAN Gateway</td>
+							<td>
+								HPE Juniper Networking
+									<a class="btn" role="button" data-toggle="collapse" id="a13474" href="#d13474" onclick="ShowContacts(13474)">
+										<i id="i13474" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13474" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (9/23/2026)</td>
+						</tr>
+						<tr>
+							<td>HPE Juniper Networks SRX300, SRX320, SRX340, SRX345, and SRX345-DUAL Firewalls</td>
+							<td>
+								HPE Juniper Networking
+									<a class="btn" role="button" data-toggle="collapse" id="a13379" href="#d13379" onclick="ShowContacts(13379)">
+										<i id="i13379" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13379" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (12/2/2026)</td>
+						</tr>
+						<tr>
+							<td>Junos® OS Evolved Alpha PHY MACsec Cryptographic Module Version 1.0</td>
+							<td>
+								HPE Juniper Networking
+									<a class="btn" role="button" data-toggle="collapse" id="a13241" href="#d13241" onclick="ShowContacts(13241)">
+										<i id="i13241" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13241" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (11/23/2026)</td>
+						</tr>
+						<tr>
+							<td>IBM 4770-001 CCA Hardware Security Module</td>
+							<td>
+								IBM
+									<a class="btn" role="button" data-toggle="collapse" id="a13239" href="#d13239" onclick="ShowContacts(13239)">
+										<i id="i13239" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13239" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/18/2026)</td>
+						</tr>
+						<tr>
+							<td>IBM 4770-001 EP11 Hardware Security Module</td>
+							<td>
+								IBM
+									<a class="btn" role="button" data-toggle="collapse" id="a13732" href="#d13732" onclick="ShowContacts(13732)">
+										<i id="i13732" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13732" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/14/2026)</td>
+						</tr>
+						<tr>
+							<td>IBM® NVMe FlashCore™ Module 4</td>
+							<td>
+								IBM® Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13838" href="#d13838" onclick="ShowContacts(13838)">
+										<i id="i13838" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13838" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (12/4/2026)</td>
+						</tr>
+						<tr>
+							<td>Infoblox Trinzic Hardware Appliances (TE)</td>
+							<td>
+								Infoblox
+									<a class="btn" role="button" data-toggle="collapse" id="a13878" href="#d13878" onclick="ShowContacts(13878)">
+										<i id="i13878" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13878" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/2/2026)</td>
+						</tr>
+						<tr>
+							<td>Infoblox Trinzic Hardware Appliances (TE/ND)</td>
+							<td>
+								Infoblox
+									<a class="btn" role="button" data-toggle="collapse" id="a13877" href="#d13877" onclick="ShowContacts(13877)">
+										<i id="i13877" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13877" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/2/2026)</td>
+						</tr>
+						<tr>
+							<td>Infoblox Trinzic Hardware Appliances (TE/TR/ND)</td>
+							<td>
+								Infoblox
+									<a class="btn" role="button" data-toggle="collapse" id="a13606" href="#d13606" onclick="ShowContacts(13606)">
+										<i id="i13606" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13606" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/28/2026)</td>
+						</tr>
+						<tr>
+							<td>Infoblox Trinzic Virtual Appliances</td>
+							<td>
+								Infoblox
+									<a class="btn" role="button" data-toggle="collapse" id="a13607" href="#d13607" onclick="ShowContacts(13607)">
+										<i id="i13607" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13607" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/29/2026)</td>
+						</tr>
+						<tr>
+							<td>Inline Crypto Engine (ICE)</td>
+							<td>
+								Intel Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13492" href="#d13492" onclick="ShowContacts(13492)">
+										<i id="i13492" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13492" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (6/3/2026)</td>
+						</tr>
+						<tr>
+							<td>Inline Crypto Engine (ICE)</td>
+							<td>
+								Intel Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13702" href="#d13702" onclick="ShowContacts(13702)">
+										<i id="i13702" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13702" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (6/3/2026)</td>
+						</tr>
+						<tr>
+							<td>Non-Volatile Memory express (NVMe) Data Path Security Cluster (DPSC) Module</td>
+							<td>
+								Intel Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13703" href="#d13703" onclick="ShowContacts(13703)">
+										<i id="i13703" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13703" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (6/5/2026)</td>
+						</tr>
+						<tr>
+							<td>Non-Volatile Memory express (NVMe) Data Path Security Cluster (DPSC) Module</td>
+							<td>
+								Intel Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13503" href="#d13503" onclick="ShowContacts(13503)">
+										<i id="i13503" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13503" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (5/27/2026)</td>
+						</tr>
+						<tr>
+							<td>diskAshur DT3</td>
+							<td>
+								iStorage Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13227" href="#d13227" onclick="ShowContacts(13227)">
+										<i id="i13227" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13227" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/16/2026)</td>
+						</tr>
+						<tr>
+							<td>diskAshur PRO3</td>
+							<td>
+								iStorage Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13226" href="#d13226" onclick="ShowContacts(13226)">
+										<i id="i13226" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13226" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/16/2026)</td>
+						</tr>
+						<tr>
+							<td>KeyPair FIPS Provider Plus</td>
+							<td>
+								KeyPair Consulting Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13473" href="#d13473" onclick="ShowContacts(13473)">
+										<i id="i13473" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13473" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (8/19/2026)</td>
+						</tr>
+						<tr>
+							<td>KIOXIA FIPS TC58NC1142GTC Crypto Sub-Chip </td>
+							<td>
+								KIOXIA Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13899" href="#d13899" onclick="ShowContacts(13899)">
+										<i id="i13899" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13899" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (12/2/2026)</td>
+						</tr>
+						<tr>
+							<td> BC-FJA (Bouncy Castle FIPS Java API)</td>
+							<td>
+								Legion of the Bouncy Castle Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13866" href="#d13866" onclick="ShowContacts(13866)">
+										<i id="i13866" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13866" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/27/2026)</td>
+						</tr>
+						<tr>
+							<td>BC-FJA (Bouncy Castle FIPS Java API)</td>
+							<td>
+								Legion of the Bouncy Castle Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13813" href="#d13813" onclick="ShowContacts(13813)">
+										<i id="i13813" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13813" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/10/2026)</td>
+						</tr>
+						<tr>
+							<td>BC-FNA (Bouncy Castle FIPS .NET API)</td>
+							<td>
+								Legion of the Bouncy Castle Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13479" href="#d13479" onclick="ShowContacts(13479)">
+										<i id="i13479" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13479" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (5/18/2026)</td>
+						</tr>
+						<tr>
+							<td>Marvell LS2 HSM Family</td>
+							<td>
+								Marvell Semiconductor, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13765" href="#d13765" onclick="ShowContacts(13765)">
+										<i id="i13765" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13765" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/16/2026)</td>
+						</tr>
+						<tr>
+							<td>DPU FunOS Cryptolib</td>
+							<td>
+								Microsoft Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13548" href="#d13548" onclick="ShowContacts(13548)">
+										<i id="i13548" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13548" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/28/2026)</td>
+						</tr>
+						<tr>
+							<td>SBP Cryptographic Module</td>
+							<td>
+								Microsoft Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13547" href="#d13547" onclick="ShowContacts(13547)">
+										<i id="i13547" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13547" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/28/2026)</td>
+						</tr>
+						<tr>
+							<td>Key Variable Loader (KVL) 5000 PIKE</td>
+							<td>
+								Motorola Solutions Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13865" href="#d13865" onclick="ShowContacts(13865)">
+										<i id="i13865" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13865" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/30/2026)</td>
+						</tr>
+						<tr>
+							<td>Voice Processing Module Cryptographic Module (VPMCM)/Telephone Media Gateway Cryptographic Module (TMGCM)</td>
+							<td>
+								Motorola Solutions Inc.,
+									<a class="btn" role="button" data-toggle="collapse" id="a13859" href="#d13859" onclick="ShowContacts(13859)">
+										<i id="i13859" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13859" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/30/2026)</td>
+						</tr>
+						<tr>
+							<td>Astro PDEG Motorola Advanced Crypto Engine (MACE)</td>
+							<td>
+								Motorola Solutions, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/11/2026)</td>
+						</tr>
+						<tr>
+							<td>Key Variable Loader (KVL) 5000 PIKE</td>
+							<td>
+								Motorola Solutions, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/10/2026)</td>
+						</tr>
+						<tr>
+							<td>KMF/Wave/Console CRYPTR</td>
+							<td>
+								Motorola Solutions, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13673" href="#d13673" onclick="ShowContacts(13673)">
+										<i id="i13673" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13673" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/21/2026)</td>
+						</tr>
+						<tr>
+							<td>Motorola Solutions Advanced Crypto Engine (MACE) HSM - Security Level 2</td>
+							<td>
+								Motorola Solutions, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13873" href="#d13873" onclick="ShowContacts(13873)">
+										<i id="i13873" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13873" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/29/2026)</td>
+						</tr>
+						<tr>
+							<td>Motorola Solutions Advanced Crypto Engine (MACE) HSM - Security Level 3</td>
+							<td>
+								Motorola Solutions, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13881" href="#d13881" onclick="ShowContacts(13881)">
+										<i id="i13881" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13881" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/3/2026)</td>
+						</tr>
+						<tr>
+							<td>Motorola Solutions Cryptographic Software Module</td>
+							<td>
+								Motorola Solutions, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (10/16/2026)</td>
+						</tr>
+						<tr>
+							<td>NetApp CryptoMod</td>
+							<td>
+								NetApp, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13795" href="#d13795" onclick="ShowContacts(13795)">
+										<i id="i13795" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13795" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (10/20/2026)</td>
+						</tr>
+						<tr>
+							<td>Nokia SR Cryptographic Module (SRCM)</td>
+							<td>
+								Nokia Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a12911" href="#d12911" onclick="ShowContacts(12911)">
+										<i id="i12911" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d12911" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (10/9/2026)</td>
+						</tr>
+						<tr>
+							<td>Nokia 1830 Photonic Service Switch (PSS) & Nokia 1830 Photonic Service Interconnect- Line (PSI-L)</td>
+							<td>
+								Nokia of America Corporation (Nokia)
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/16/2026)</td>
+						</tr>
+						<tr>
+							<td>Nokia 1830 Photonic Service Switch (PSS) R23.3 Nokia 1830 Photonic Service Interconnect – Modular (PSI-M) R23.3</td>
+							<td>
+								Nokia of America Corporation (Nokia)
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/10/2026)</td>
+						</tr>
+						<tr>
+							<td>Digipass GO7</td>
+							<td>
+								OneSpan
+									<a class="btn" role="button" data-toggle="collapse" id="a13835" href="#d13835" onclick="ShowContacts(13835)">
+										<i id="i13835" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13835" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/3/2026)</td>
+						</tr>
+						<tr>
+							<td>Acme Packet 1100, Acme Packet 3900, Acme Packet 3950, Acme Packet 4900 and Acme Packet 6400</td>
+							<td>
+								Oracle Communications
+									<a class="btn" role="button" data-toggle="collapse" id="a13739" href="#d13739" onclick="ShowContacts(13739)">
+										<i id="i13739" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13739" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/16/2026)</td>
+						</tr>
+						<tr>
+							<td>Acme Packet 4600 and Acme Packet 6350</td>
+							<td>
+								Oracle Communications
+									<a class="btn" role="button" data-toggle="collapse" id="a13740" href="#d13740" onclick="ShowContacts(13740)">
+										<i id="i13740" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13740" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/17/2026)</td>
+						</tr>
+						<tr>
+							<td>Acme Packet VME</td>
+							<td>
+								Oracle Communications
+									<a class="btn" role="button" data-toggle="collapse" id="a13741" href="#d13741" onclick="ShowContacts(13741)">
+										<i id="i13741" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13741" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/5/2026)</td>
+						</tr>
+						<tr>
+							<td>Oracle Enterprise Communications Broker</td>
+							<td>
+								Oracle Communications
+									<a class="btn" role="button" data-toggle="collapse" id="a13695" href="#d13695" onclick="ShowContacts(13695)">
+										<i id="i13695" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13695" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/16/2026)</td>
+						</tr>
+						<tr>
+							<td>Oracle OpenSSL FIPS Provider</td>
+							<td>
+								Oracle Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13544" href="#d13544" onclick="ShowContacts(13544)">
+										<i id="i13544" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13544" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (6/12/2026)</td>
+						</tr>
+						<tr>
+							<td>Oracle T93 Cryptographic Module</td>
+							<td>
+								Oracle Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13696" href="#d13696" onclick="ShowContacts(13696)">
+										<i id="i13696" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13696" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (12/4/2026)</td>
+						</tr>
+						<tr>
+							<td>PAN-OS running on PA-400 Series, PA-500 Series, PA-1400 Series, PA-3400 Series, PA-5400 Series, PA-5450, PA-5500 Series, and PA-7500 NGFWs</td>
+							<td>
+								Palo Alto Networks, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13648" href="#d13648" onclick="ShowContacts(13648)">
+										<i id="i13648" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13648" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (12/1/2026)</td>
+						</tr>
+						<tr>
+							<td>Phison PASCARI D Series EDSFF NVMe TCG OPAL SSC Self-Encrypting Enterprise SSD </td>
+							<td>
+								Phison Electronics Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13879" href="#d13879" onclick="ShowContacts(13879)">
+										<i id="i13879" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13879" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (12/2/2026)</td>
+						</tr>
+						<tr>
+							<td>Phison TCG OPAL SSC Self-Encrypting SSD PS3112/PS5012 Series</td>
+							<td>
+								Phison Electronics Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13088" href="#d13088" onclick="ShowContacts(13088)">
+										<i id="i13088" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13088" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/24/2026)</td>
+						</tr>
+						<tr>
+							<td>X5 Postal Security Device (PSD)</td>
+							<td>
+								Pitney Bowes, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (10/21/2026)</td>
+						</tr>
+						<tr>
+							<td>FlashBlade Data Encryption Module</td>
+							<td>
+								Pure Storage, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (12/1/2026)</td>
+						</tr>
+						<tr>
+							<td>Quadient Postal Security Device</td>
+							<td>
+								Quadient Technologies
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (10/8/2026)</td>
+						</tr>
+						<tr>
+							<td>Qualcomm® Crypto Engine Core</td>
+							<td>
+								Qualcomm Technologies, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13912" href="#d13912" onclick="ShowContacts(13912)">
+										<i id="i13912" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13912" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (12/4/2026)</td>
+						</tr>
+						<tr>
+							<td>Qualcomm® Crypto Engine Core</td>
+							<td>
+								Qualcomm Technologies, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13852" href="#d13852" onclick="ShowContacts(13852)">
+										<i id="i13852" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13852" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/28/2026)</td>
+						</tr>
+						<tr>
+							<td>Qualcomm® Inline Crypto Engine (NVMe)</td>
+							<td>
+								Qualcomm Technologies, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13849" href="#d13849" onclick="ShowContacts(13849)">
+										<i id="i13849" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13849" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (11/25/2026)</td>
+						</tr>
+						<tr>
+							<td>Qualcomm® Inline Crypto Engine (UFS)</td>
+							<td>
+								Qualcomm Technologies, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13910" href="#d13910" onclick="ShowContacts(13910)">
+										<i id="i13910" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13910" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (12/3/2026)</td>
+						</tr>
+						<tr>
+							<td>Qualcomm® Inline Crypto Engine (UFS)</td>
+							<td>
+								Qualcomm Technologies, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13863" href="#d13863" onclick="ShowContacts(13863)">
+										<i id="i13863" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13863" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/26/2026)</td>
+						</tr>
+						<tr>
+							<td>Qualcomm® Pseudo Random Number Generator</td>
+							<td>
+								Qualcomm Technologies, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (8/10/2026)</td>
+						</tr>
+						<tr>
+							<td>Qualcomm® Pseudo Random Number Generator</td>
+							<td>
+								Qualcomm Technologies, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13876" href="#d13876" onclick="ShowContacts(13876)">
+										<i id="i13876" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13876" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/4/2026)</td>
+						</tr>
+						<tr>
+							<td>Qualcomm® Snapdragon Guardian Crypto Engine</td>
+							<td>
+								Qualcomm Technologies, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13853" href="#d13853" onclick="ShowContacts(13853)">
+										<i id="i13853" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13853" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/28/2026)</td>
+						</tr>
+						<tr>
+							<td>Red Hat Enterprise Linux 8 Kernel Cryptographic API</td>
+							<td>
+								Red Hat, LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (9/16/2026)</td>
+						</tr>
+						<tr>
+							<td>Red Hat Enterprise Linux 9 gnutls</td>
+							<td>
+								Red Hat, LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/7/2026)</td>
+						</tr>
+						<tr>
+							<td>Riverbed Cryptographic Module</td>
+							<td>
+								Riverbed Technology LLC
+									<a class="btn" role="button" data-toggle="collapse" id="a13814" href="#d13814" onclick="ShowContacts(13814)">
+										<i id="i13814" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13814" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (8/6/2026)</td>
+						</tr>
+						<tr>
+							<td>CryptoComply 140-3 FIPS Provider with PQC</td>
+							<td>
+								SafeLogic, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13604" href="#d13604" onclick="ShowContacts(13604)">
+										<i id="i13604" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13604" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (11/18/2026)</td>
+						</tr>
+						<tr>
+							<td>Samsung Kernel Cryptographic Module</td>
+							<td>
+								Samsung Electronics Co., Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13358" href="#d13358" onclick="ShowContacts(13358)">
+										<i id="i13358" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13358" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/20/2026)</td>
+						</tr>
+						<tr>
+							<td>Samsung Kernel Cryptographic Module</td>
+							<td>
+								Samsung Electronics Co., Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13357" href="#d13357" onclick="ShowContacts(13357)">
+										<i id="i13357" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13357" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (10/16/2026)</td>
+						</tr>
+						<tr>
+							<td>Samsung NVMe TCG Opal SSC SEDs PM1743 Series</td>
+							<td>
+								Samsung Electronics Co., Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/17/2026)</td>
+						</tr>
+						<tr>
+							<td>Samsung SCrypto Cryptographic Module v2.9</td>
+							<td>
+								Samsung Electronics Co., Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13554" href="#d13554" onclick="ShowContacts(13554)">
+										<i id="i13554" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13554" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (12/3/2026)</td>
+						</tr>
+						<tr>
+							<td>Samsung TCG Opal SSC Cryptographic Sub-Chip Evan</td>
+							<td>
+								Samsung Electronics Co., Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13903" href="#d13903" onclick="ShowContacts(13903)">
+										<i id="i13903" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13903" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (12/2/2026)</td>
+						</tr>
+						<tr>
+							<td>Samsung TCG Opal SSC Cryptographic Sub-Chip Evan</td>
+							<td>
+								Samsung Electronics Co., Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a13900" href="#d13900" onclick="ShowContacts(13900)">
+										<i id="i13900" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13900" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (12/2/2026)</td>
+						</tr>
+						<tr>
+							<td>SAP SE Garden Linux 1877 GnuTLS Cryptographic Module</td>
+							<td>
+								SAP SE
+									<a class="btn" role="button" data-toggle="collapse" id="a13746" href="#d13746" onclick="ShowContacts(13746)">
+										<i id="i13746" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13746" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/13/2026)</td>
+						</tr>
+						<tr>
+							<td>SAP SE Garden Linux 1877 Kernel Cryptographic Module</td>
+							<td>
+								SAP SE
+									<a class="btn" role="button" data-toggle="collapse" id="a13744" href="#d13744" onclick="ShowContacts(13744)">
+										<i id="i13744" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13744" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (12/1/2026)</td>
+						</tr>
+						<tr>
+							<td>SAP SE Garden Linux OpenSSL Cryptographic Module</td>
+							<td>
+								SAP SE
+									<a class="btn" role="button" data-toggle="collapse" id="a13745" href="#d13745" onclick="ShowContacts(13745)">
+										<i id="i13745" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13745" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (10/22/2026)</td>
+						</tr>
+						<tr>
+							<td>Securosys Primus HSM</td>
+							<td>
+								Securosys SA
+									<a class="btn" role="button" data-toggle="collapse" id="a13531" href="#d13531" onclick="ShowContacts(13531)">
+										<i id="i13531" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13531" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/10/2026)</td>
+						</tr>
+						<tr>
+							<td>Silvus Streamcaster Series Mesh 4k Radio</td>
+							<td>
+								Silvus Technologies
+									<a class="btn" role="button" data-toggle="collapse" id="a13589" href="#d13589" onclick="ShowContacts(13589)">
+										<i id="i13589" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13589" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Finalization  (11/25/2026)</td>
+						</tr>
+						<tr>
+							<td>Silvus Streamcaster Series Mesh SL5200 OEM</td>
+							<td>
+								Silvus Technologies
+									<a class="btn" role="button" data-toggle="collapse" id="a13768" href="#d13768" onclick="ShowContacts(13768)">
+										<i id="i13768" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13768" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (10/20/2026)</td>
+						</tr>
+						<tr>
+							<td>Silvus Streamcaster Series Mesh SM5200 Radio</td>
+							<td>
+								Silvus Technologies
+									<a class="btn" role="button" data-toggle="collapse" id="a13767" href="#d13767" onclick="ShowContacts(13767)">
+										<i id="i13767" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13767" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (10/20/2026)</td>
+						</tr>
+						<tr>
+							<td>PE9010 and PE9030 M.2 2280D NVMe TCG Opal SSC SED</td>
+							<td>
+								SK hynix Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13460" href="#d13460" onclick="ShowContacts(13460)">
+										<i id="i13460" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13460" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (8/8/2025)</td>
+						</tr>
+						<tr>
+							<td>SK hynix PE9010 E1.S NVMe TCG Opal SSC SED</td>
+							<td>
+								SK hynix Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13571" href="#d13571" onclick="ShowContacts(13571)">
+										<i id="i13571" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13571" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (12/18/2025)</td>
+						</tr>
+						<tr>
+							<td>SK hynix PEB110 E1.S NVMe TCG Opal SSC SED</td>
+							<td>
+								SK hynix Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13610" href="#d13610" onclick="ShowContacts(13610)">
+										<i id="i13610" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13610" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (12/18/2025)</td>
+						</tr>
+						<tr>
+							<td>SK hynix PS1010 And PS1030 NVMe Opal SEDs</td>
+							<td>
+								SK hynix memory solutions America Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13562" href="#d13562" onclick="ShowContacts(13562)">
+										<i id="i13562" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13562" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Review  (11/25/2025)</td>
+						</tr>
+						<tr>
+							<td>Solidigm™ P5336 SSD</td>
+							<td>
+								Solidigm Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13680" href="#d13680" onclick="ShowContacts(13680)">
+										<i id="i13680" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13680" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (12/4/2026)</td>
+						</tr>
+						<tr>
+							<td>Solidigm™ P5430 SSD</td>
+							<td>
+								Solidigm Inc. 
+									<a class="btn" role="button" data-toggle="collapse" id="a13575" href="#d13575" onclick="ShowContacts(13575)">
+										<i id="i13575" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13575" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (12/4/2026)</td>
+						</tr>
+						<tr>
+							<td>SonicWall Gen8.2 TZ and NSa Series</td>
+							<td>
+								SonicWall, Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a13891" href="#d13891" onclick="ShowContacts(13891)">
+										<i id="i13891" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13891" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/20/2026)</td>
+						</tr>
+						<tr>
+							<td>Trusted Platform Module ST33TPHF2XSPI / ST33TPHF2XI2C</td>
+							<td>
+								STMicroelectronics
+									<a class="btn" role="button" data-toggle="collapse" id="a13831" href="#d13831" onclick="ShowContacts(13831)">
+										<i id="i13831" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13831" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/13/2026)</td>
+						</tr>
+						<tr>
+							<td>iShield Key Module</td>
+							<td>
+								Swissbit
+									<a class="btn" role="button" data-toggle="collapse" id="a12961" href="#d12961" onclick="ShowContacts(12961)">
+										<i id="i12961" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d12961" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (12/1/2025)</td>
+						</tr>
+						<tr>
+							<td>IDCore 3230 / 230 Platform</td>
+							<td>
+								Thales
+									<a class="btn" role="button" data-toggle="collapse" id="a-9000" href="#d-9000" onclick="ShowContacts(-9000)">
+										<i id="i-9000" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d-9000" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (8/18/2026)</td>
+						</tr>
+						<tr>
+							<td>IDPrime PIV 4.1 FIDO 2.1 on IDcore 3230</td>
+							<td>
+								Thales
+									<a class="btn" role="button" data-toggle="collapse" id="a13772" href="#d13772" onclick="ShowContacts(13772)">
+										<i id="i13772" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13772" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (11/24/2026)</td>
+						</tr>
+						<tr>
+							<td>IDPrime930C/3930C</td>
+							<td>
+								THALES
+									<a class="btn" role="button" data-toggle="collapse" id="a13743" href="#d13743" onclick="ShowContacts(13743)">
+										<i id="i13743" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13743" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/19/2026)</td>
+						</tr>
+						<tr>
+							<td>IDPrime930C/3930C FIDO2.1</td>
+							<td>
+								THALES
+									<a class="btn" role="button" data-toggle="collapse" id="a13742" href="#d13742" onclick="ShowContacts(13742)">
+										<i id="i13742" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13742" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/30/2026)</td>
+						</tr>
+						<tr>
+							<td>Thales Cryptovisor K7 Cryptographic Module</td>
+							<td>
+								Thales
+									<a class="btn" role="button" data-toggle="collapse" id="a13264" href="#d13264" onclick="ShowContacts(13264)">
+										<i id="i13264" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13264" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (12/1/2026)</td>
+						</tr>
+						<tr>
+							<td>Thales Luna K7 Cryptographic Module</td>
+							<td>
+								Thales
+									<a class="btn" role="button" data-toggle="collapse" id="a13496" href="#d13496" onclick="ShowContacts(13496)">
+										<i id="i13496" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13496" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/4/2026)</td>
+						</tr>
+						<tr>
+							<td>THCL FIPS Provider for OpenSSL</td>
+							<td>
+								Thales DIS (Singapore) Pte. Ltd.
+									<a class="btn" role="button" data-toggle="collapse" id="a12926" href="#d12926" onclick="ShowContacts(12926)">
+										<i id="i12926" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d12926" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (4/30/2026)</td>
+						</tr>
+						<tr>
+							<td>ZENALTIS cryptographic PCIe board</td>
+							<td>
+								Toshiba Corporation
+									<a class="btn" role="button" data-toggle="collapse" id="a13890" href="#d13890" onclick="ShowContacts(13890)">
+										<i id="i13890" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13890" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Review  (11/30/2026)</td>
+						</tr>
+						<tr>
+							<td>u.trust Anchor CSe</td>
+							<td>
+								Utimaco IS GmbH
+									<a class="btn" role="button" data-toggle="collapse" id="a13620" href="#d13620" onclick="ShowContacts(13620)">
+										<i id="i13620" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13620" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - Lab  (11/10/2026)</td>
+						</tr>
+						<tr>
+							<td>Wind River eLxr Pro OpenSSL Cryptographic Module</td>
+							<td>
+								Wind River
+									<a class="btn" role="button" data-toggle="collapse" id="a13660" href="#d13660" onclick="ShowContacts(13660)">
+										<i id="i13660" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d13660" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Comment Resolution - CMVP  (11/5/2026)</td>
+						</tr>
+						<tr>
+							<td>wolfCrypt</td>
+							<td>
+								wolfSSL Inc.
+									<a class="btn" role="button" data-toggle="collapse" id="a12904" href="#d12904" onclick="ShowContacts(12904)">
+										<i id="i12904" class="fa fa-search-plus"><span class="element-invisible">View Contacts</span></i>
+									</a>
+									<div id="d12904" class="collapse"></div>
+							</td>
+							<td>FIPS 140-3</td>
+							<td class="nowrap">Pending Resubmission  (4/16/2026)</td>
+						</tr>
+				</tbody>
+				<tfoot id="MIPFooter">
+						<tr>
+							<td colspan="3">Displayed</td>
+							<td>176</td>
+						</tr>
+						<tr>
+							<td colspan="3">Not Displayed</td>
+							<td>12</td>
+						</tr>
+						<tr>
+							<td colspan="3">Total</td>
+							<td>188</td>
+						</tr>
+				</tfoot>
+			</table>
+
+	</div>
+
+</div>
+
+<div class="row">
+    <div class="col-md-12 historical-data-area" id="historical-data-area">
+
+            <span>Created <span id="page-created-date">October 11, 2016</span>, Updated <span id="page-updated-date">December 04, 2026</span></span>
+    </div>
+</div>
+
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">
+	function ShowContacts(submissionID) {
+		var div = document.querySelector('#d' + submissionID);
+		if (div.innerHTML.trim() == "") {
+			let xmlhttp = new XMLHttpRequest();
+			xmlhttp.addEventListener("load", function () {
+				var response = JSON.parse(xmlhttp.responseText);
+				div.innerHTML = response;
+				if (response === '') { document.querySelector('#a' + submissionID).remove(); }
+				else {
+					document.querySelector('#i' + submissionID).classList.replace("fa-search-plus", "fa-search-minus");
+				}
+			});
+			xmlhttp.open('GET', '/csrcservices/public/cmvp/CMVPRESTApi/VendorContacts/' + submissionID);
+			xmlhttp.send();
+		}
+		else {
+			div.innerHTML = "";
+			document.querySelector('#i' + submissionID).classList.replace("fa-search-minus", "fa-search-plus");
+		}
+	};
+</script>
+
+
+        <div id="footer-pusher"></div>
+
+    </div>
+
+    
+
+    <footer id="footer">
+    <div class="container">
+
+        <div class="row">
+            <div class="col-sm-6">
+                <span class="hidden-xs">
+                    <a href="https://www.nist.gov" title="National Institute of Standards and Technology" rel="home" target='_blank' rel="noopener noreferrer" class="footer-nist-logo" id="footer-nist-logo-link">
+                        <img src="/CSRC/Media/images/nist-logo-brand-white.svg" alt="National Institute of Standards and Technology logo" id="footer-nist-logo" />
+                    </a>
+                </span>
+
+                <div class="row footer-contact-container">
+                    <div class="col-sm-12" id="footer-address">
+                        <strong>HEADQUARTERS</strong><br>
+                        100 Bureau Drive<br>
+                        Gaithersburg, MD 20899
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6">
+                <ul class="social-list text-right" style="display: block;">
+                    <li class="field-item service-twitter list-horiz">
+                        <a href="https://x.com/NISTCyber" class="social-btn social-btn--large extlink ext" id="footer-social-twitter-link">
+                            <i class="fa-brands fa-x-twitter fa-fw"><span class="element-invisible">X</span></i><span class="ext"><span class="element-invisible"> (link is external)</span></span>
+                        </a>
+                    </li>
+                    <li class="field-item service-facebook list-horiz">
+                        <a href="https://www.facebook.com/NIST" class="social-btn social-btn--large extlink ext" id="footer-social-facebook-link">
+                            <i class="fa fa-facebook fa-fw"><span class="element-invisible">facebook</span></i><span class="ext"><span class="element-invisible"> (link is external)</span></span>
+                        </a>
+
+                    </li>
+                    <li class="field-item service-linkedin list-horiz">
+                        <a href="https://www.linkedin.com/company/nist" class="social-btn social-btn--large extlink ext" id="footer-social-linkedin-link">
+                            <i class="fa fa-linkedin fa-fw"><span class="element-invisible">linkedin</span></i><span class="ext"><span class="element-invisible"> (link is external)</span></span>
+                        </a>
+
+                    </li>
+                    <li class="field-item service-instagram list-horiz">
+                        <a href="https://www.instagram.com/usnistgov/" class="social-btn social-btn--large extlink ext" id="footer-social-instagram-link">
+                            <i class="fa fa-instagram fa-fw"><span class="element-invisible">instagram</span></i>
+                            <span class="ext"><span class="element-invisible"> (link is external)</span></span>
+                        </a>
+
+                    </li>
+                    <li class="field-item service-youtube list-horiz">
+                        <a href="https://www.youtube.com/user/USNISTGOV" class="social-btn social-btn--large extlink ext" id="footer-social-youtube-link">
+                            <i class="fa fa-youtube fa-fw"><span class="element-invisible">youtube</span></i><span class="ext"><span class="element-invisible"> (link is external)</span></span>
+                        </a>
+
+                    </li>
+                    <li class="field-item service-rss list-horiz">
+                        <a href="https://www.nist.gov/news-events/nist-rss-feeds" class="social-btn social-btn--large extlink" id="footer-social-rss-link">
+                            <i class="fa fa-rss fa-fw"><span class="element-invisible">rss</span></i>
+                        </a>
+
+                    </li>
+                    <li class="field-item service-govdelivery list-horiz last">
+                        <a href="https://public.govdelivery.com/accounts/USNIST/subscriber/new?qsp=USNIST_3" class="social-btn social-btn--large extlink ext" title="Subscribe to CSRC and publication updates, and other NIST cybersecurity news" id="footer-social-govdelivery-link">
+                            <i class="fa fa-envelope fa-fw"><span class="element-invisible">govdelivery</span></i><span class="ext"><span class="element-invisible"> (link is external)</span></span>
+                        </a>
+                    </li>
+                </ul>
+                <p class="text-right">
+                    Want updates about CSRC and our publications?
+                    <a href="https://public.govdelivery.com/accounts/USNIST/subscriber/new?qsp=USNIST_3" class="btn btn-lg btn-primary" style="background-color: #12659c!important; border-color: #12659c!important;" id="footer-subscribe-link">Subscribe</a>
+                </p>
+            </div>
+        </div>
+        <div class="row hidden-sm hidden-md hidden-lg">
+            <div class="col-sm-12">
+                <a href="https://www.nist.gov" title="National Institute of Standards and Technology" rel="home" target='_blank' rel="noopener noreferrer" class="footer-nist-logo" id="footer-bottom-nist-logo-link">
+                    <img src="/CSRC/Media/images/logo_rev.png" alt="National Institute of Standards and Technology logo" id="footer-bottom-nist-logo" />
+                </a>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-sm-6">
+                <p>
+                    <a href="/about/contact" id="footer-contact-us-link">Contact Us</a> |
+                    <a href="https://www.nist.gov/about-nist/visit" style="display: inline-block;" id="footer-org-link">Our Other Offices</a>
+                </p>
+            </div>
+            <div class="col-sm-6">
+                <span class="pull-right text-right">
+                    Send inquiries to <a href="/cdn-cgi/l/email-protection#42213130216f2b2c33372b303b022c2b31366c252d347d313720282721367f01111001620b2c33372b303b" style="display: inline-block;" id="footer-inquiries-link"><span class="__cf_email__" data-cfemail="ff9c8c8d9cd296918e8a968d86bf91968c8bd1989089">[email&#160;protected]</span></a>
+                </span>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="footer-bottom-links-container" id="footer-bottom-links-container">
+                <ul>
+                  <li><a href="https://www.nist.gov/privacy-policy">Site Privacy</a></li>
+                  <li><a href="https://www.nist.gov/oism/accessibility">Accessibility</a></li>
+                  <li><a href="https://www.nist.gov/privacy">Privacy Program</a></li>
+                  <li><a href="https://www.nist.gov/oism/copyrights">Copyrights</a></li>
+                  <li><a href="https://www.commerce.gov/vulnerability-disclosure-policy">Vulnerability Disclosure</a></li>
+                  <li><a href="https://www.nist.gov/no-fear-act-policy">No Fear Act Policy</a></li>
+                  <li><a href="https://www.nist.gov/foia">FOIA</a></li>
+                  <li><a href="https://www.nist.gov/environmental-policy-statement">Environmental Policy</a></li>
+                  <li><a href="https://www.nist.gov/summary-report-scientific-integrity">Scientific Integrity</a></li>
+                  <li><a href="https://www.nist.gov/nist-information-quality-standards">Information Quality Standards</a></li>
+                  <li><a href="https://www.commerce.gov/">Commerce.gov</a></li>
+                  <li><a href="https://www.science.gov/">Science.gov</a></li>
+                  <li><a href="https://www.usa.gov/">USA.gov</a></li>
+                  <li><a href="https://vote.gov/">Vote.gov</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript" src="/dist/js/quick-collapse.js"></script>
+<script type="text/javascript" src="/dist/app.bundle.js"></script>
+<!-- USWDS Bottom -->
+<script type="text/javascript" src="/dist/uswds/js/uswds.min.js"></script>
+
+    
+
+    <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a66193e64e96a375',t:'MTc5NjYyNjAzMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a66193e64e96a375',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
